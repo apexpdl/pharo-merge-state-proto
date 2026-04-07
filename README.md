@@ -53,4 +53,4 @@ Part of my GSoC 2026 exploration for the Register Allocation project with Pharo 
 
 ## Author
 
-Apex Poudel - apexpoudel@gmail.com
+Apex Poudel - apexpoudel111@gmail.com
